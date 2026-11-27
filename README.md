@@ -64,3 +64,19 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+## Ficha del proyecto
+
+Proyecto web PHP con Laravel, dependencias Composer y recursos de frontend.
+
+### Contenido
+
+- [config](./config), [database](./database), [storage](./storage), [app](./app), [package.json](./package.json), [composer.json](./composer.json), [public/index.php](./public/index.php).
+
+### Uso
+
+Consulta [package.json](./package.json) para comprobar los requisitos de Node.js y los scripts disponibles en esta revisión.
+
+### Origen
+
+- [Repositorio de origen](https://github.com/miguelclaros23/senior-developer)
